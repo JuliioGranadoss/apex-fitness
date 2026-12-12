@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Fitness | Julio Granados</title>
+    <link rel="stylesheet" href="./style.css">
+    <meta name="description" content="Apex Fitness, a responsive HTML and CSS landing page for a fictional gym.">
+</head>
+<body>
+    <div class="container">
+        <!--NAVBAR-->
+        <header class="navbar">
+            <nav aria-label="Main navigation">
+                <h2>Apex</h2>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#programs">Classes</a></li>
+                    <li><a href="#contact">Join</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+
+        <!--HERO-->
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <h1>Train hard. Stay Strong</h1>
+                <p>Join our community of fitness enthusiasts and achieve your goals with personalized training plans.
+                </p>
+                <a class="cta" href="#contact">Join Now</a>
+            </div>
+        </section>
+
+        <!--CARDS-->
+        <section class="features">
+            <h2>Services</h2>
+            <div class="cards">
+                <div class="card">
+                    <p>Strength Training</p>
+                </div>
+                <div class="card">
+                    <p>Yoga Classes</p>
+                </div>
+                <div class="card">
+                    <p>Boxing</p>
+                </div>
+            </div>
+        </section>
+
+        <!--GRID-->
+        <section class="programs" id="programs">
+            <div class="programs-header">
+                <h2>Our Programs</h2>
+                <p>Choose the training that fits your lifestyle</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <h3>Strength Training</h3>
+                    <p>Build muscle and increase power</p>
+                </div>
+                <div class="program-card">
+                    <h3>Cardio Fitness</h3>
+                    <p>Improve endurance and burn fat</p>
+                </div>
+                <div class="program-card">
+                    <h3>Boxing</h3>
+                    <p>High intensity and stress relief</p>
+                </div>
+                <div class="program-card">
+                    <h3>Yoga</h3>
+                    <p>Flexibility, balance and recovery</p>
+                </div>
+                <div class="program-card">
+                    <h3>CrossFit</h3>
+                    <p>Full body functional training</p>
+                </div>
+                <div class="program-card">
+                    <h3>Personal Training</h3>
+                    <p>Customized plans for your goals</p>
+                </div>
+            </div>
+        </section>
+
+        <!--FORM-->
+        <section class="form" id="contact">
+            <div class="form-container">
+                <div class="form-text">
+                    <h2>Join Apex Today</h2>
+                    <p>Start your transformation with a personalized plan</p>
+                </div>
+                <p class="demo-note" id="demo-note">Demo only. This example does not collect or send information.</p>
+                <fieldset class="form-fields" aria-describedby="demo-note" disabled>
+                    <legend>Sample sign-up form</legend>
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" placeholder="Enter your name">
+                    </div>  
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="goal">Goal:</label>
+                        <select id="goal">
+                            <option>Strength</option>
+                            <option>Cardio</option>
+                            <option>Weight Loss</option>
+                            <option>Boxing</option>
+                            <option>General Fitness</option>
+                        </select>
+                    </div>
+                    <button type="button">Start Now</button>
+                </fieldset>
+            </div>
+        </section>
+        </main>
+    </div>
+</body>
+
+</html>
